@@ -42,3 +42,4 @@ The project aims to highlight crucial business metrics and trends via a Power BI
 ## Conclusion
 This project harnesses Power BI's capabilities to empower stakeholders with a dynamic platform for sales data analysis. The derived insights lead to informed decisions and refined sales strategies.
 # Ecommerce-Sales-Dashboard
+# Ecommerce-Sales-Dashboard
